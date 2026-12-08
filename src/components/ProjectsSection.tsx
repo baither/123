@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Info } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { PROJECT_PROPOSALS, type ProjectProposal } from '../data/jasnoData';
 
 interface ProjectsSectionProps {
@@ -29,14 +29,6 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
           <h2 className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-[#142D48] uppercase leading-[1.08]">
             1.000.000 KM. TRI PRIORITETA. JASAN PLAN.
           </h2>
-          <div className="mt-5 inline-flex items-start gap-2.5 bg-[#FFFFFF] border border-[#142D48]/15 px-4 py-3 text-xs sm:text-sm text-[#20252B]/85">
-            <Info className="h-4 w-4 shrink-0 mt-0.5 text-[#142D48]" />
-            <span>
-              Svaki od tri ključna projekta ima jasno definisane ciljeve,
-              očekivane ishode, načine mjerenja uspjeha i vremenski okvir od 12
-              mjeseci. Kliknite na bilo koju karticu za detaljan plan.
-            </span>
-          </div>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">

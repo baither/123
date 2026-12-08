@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Check, Info } from 'lucide-react';
+import { ArrowUpRight, Check } from 'lucide-react';
 import { POLICY_PILLARS, type ProjectProposal } from '../data/jasnoData';
 
 interface ProgramSectionProps {
@@ -146,18 +146,6 @@ export const ProgramSection: React.FC<ProgramSectionProps> = ({
         })}
       </div>
 
-      {/* Constitutional & Administrative Competency Note */}
-      <div className="bg-[#FFFFFF] border-t border-[#142D48]/10 py-8">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex items-start gap-3 text-xs sm:text-sm text-[#8B9299]">
-            <Info className="h-4 w-4 shrink-0 mt-0.5 text-[#142D48]" />
-            <p>
-              Napomena: Implementacija predloženih mjera zavisi od važećih
-              ustavnih i administrativnih nadležnosti u Bosni i Hercegovini.
-            </p>
-          </div>
-        </div>
-      </div>
     </section>
   );
 };
