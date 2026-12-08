@@ -40,7 +40,7 @@ export const BudgetChart: React.FC<BudgetChartProps> = ({ onSelectProject }) => 
             viewBox="0 0 220 220"
             className="w-full h-full -rotate-90"
             role="img"
-            aria-label="Vizualizacija prijedloga pilot-budžeta od 1.000.000 KM"
+            aria-label="Vizualizacija programskog budžeta od 1.000.000 KM"
           >
             {/* Background track */}
             <circle
@@ -90,7 +90,7 @@ export const BudgetChart: React.FC<BudgetChartProps> = ({ onSelectProject }) => 
               {activeItem.amountFormatted}
             </span>
             <span className="text-xs font-bold text-[#E9B938] bg-[#142D48] px-2.5 py-0.5 mt-1.5">
-              {activeItem.percentage}% pilot-budžeta
+              {activeItem.percentage}% ukupnog budžeta
             </span>
           </div>
         </div>
@@ -166,7 +166,7 @@ export const BudgetChart: React.FC<BudgetChartProps> = ({ onSelectProject }) => 
               onClick={() => onSelectProject(activeItem.id)}
               className="shrink-0 inline-flex items-center gap-2 bg-[#E9B938] px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-[#142D48] hover:bg-[#d9aa2a] transition-colors cursor-pointer"
             >
-              <span>Detalji prijedloga</span>
+              <span>Detalji projekta</span>
               <ArrowUpRight className="h-4 w-4" />
             </button>
           </div>

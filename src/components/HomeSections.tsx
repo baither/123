@@ -158,7 +158,7 @@ export const HomeSections: React.FC<HomeSectionsProps> = ({
             <div className="inline-flex items-center gap-2 bg-[#F5F3ED] border border-[#142D48]/15 px-3.5 py-1.5 mb-5">
               <span className="h-2 w-2 bg-[#E9B938]" />
               <span className="text-xs font-bold uppercase tracking-[0.14em] text-[#142D48]">
-                Prijedlog pilot-programa (nije postojeća budžetska alokacija)
+                Jednogodišnji akcioni plan · 1.000.000 KM
               </span>
             </div>
 
@@ -167,7 +167,7 @@ export const HomeSections: React.FC<HomeSectionsProps> = ({
             </h2>
 
             <p className="mt-5 text-base sm:text-lg text-[#20252B]/80 leading-relaxed">
-              Predlažemo jednogodišnji pilot-projekat ukupne vrijednosti{' '}
+              Predstavljamo jednogodišnji reformski program ukupne vrijednosti{' '}
               <strong className="text-[#142D48]">1.000.000 KM</strong>,
               usmjeren na tri mjerljive oblasti. Pređite mišem ili kliknite na
               pojedinu stavku za detalje alokacije.
@@ -178,15 +178,15 @@ export const HomeSections: React.FC<HomeSectionsProps> = ({
 
           <div className="mt-12 pt-8 border-t border-[#142D48]/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <p className="text-xs text-[#8B9299]">
-              Napomena: Prikazani iznosi predstavljaju prijedlog pilot-budžeta za
-              jednu godinu, a ne postojeću javnu alokaciju.
+              Svi projekti su strukturirani sa jasnim rokovima, mjerljivim
+              pokazateljima i javnim izvještavanjem.
             </p>
             <button
               type="button"
               onClick={() => onNavigate('projekti')}
               className="inline-flex items-center justify-center gap-2 bg-[#142D48] px-6 py-3.5 text-sm font-bold text-[#FFFFFF] hover:bg-[#E9B938] hover:text-[#142D48] transition-colors cursor-pointer"
             >
-              <span>Pogledaj prijedlog projekta</span>
+              <span>Pogledaj projekte</span>
               <ArrowRight className="h-4 w-4" />
             </button>
           </div>

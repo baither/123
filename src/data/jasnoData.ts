@@ -197,13 +197,13 @@ export const PROJECT_PROPOSALS: ProjectProposal[] = [
     id: 'transparentnost',
     title: 'TRANSPARENTNOST',
     budget: '300.000 KM',
-    tag: 'Prijedlog pilot-projekta',
+    tag: 'Programski projekat · 12 mjeseci',
     summary:
       'Koncept javne potrošnje sa pristupačnim budžetskim informacijama, pregledom ugovora i jasnim praćenjem realizacije projekata.',
     objectives: [
       'Uspostaviti jedinstveni javni preglednik budžetskih stavki i javnih nabavki u razumljivom formatu za građane.',
       'Omogućiti praćenje statusa kapitalnih i lokalnih projekata od raspisivanja tendera do završetka radova.',
-      'Standardizirati objavu otvorenih podataka (open data) za odabrane pilot-institucije.',
+      'Standardizirati objavu otvorenih podataka (open data) za javne institucije.',
     ],
     outcomes: [
       'Građani i novinari mogu u nekoliko klikova provjeriti gdje i kako se troši javni novac.',
@@ -211,14 +211,14 @@ export const PROJECT_PROPOSALS: ProjectProposal[] = [
       'Veći nivo povjerenja kroz redovno i mjerljivo izvještavanje.',
     ],
     metrics: [
-      'Procenat objavljenih ugovora i budžetskih stavki u mašinski čitljivom formatu (ilustrativni cilj: 90%+ u pilot-općinama).',
-      'Prosječno vrijeme potrebno građaninu da pronađe informaciju o javnoj nabavci (ilustrativni cilj: ispod 60 sekundi).',
+      'Procenat objavljenih ugovora i budžetskih stavki u mašinski čitljivom formatu (cilj: 90%+ u uključenim općinama).',
+      'Prosječno vrijeme potrebno građaninu da pronađe informaciju o javnoj nabavci (cilj: ispod 60 sekundi).',
       'Broj aktivnih mjesečnih korisnika i preuzetih otvorenih skupova podataka.',
     ],
     timeline: [
       { phase: 'Faza 1', period: 'Mjesec 1 – 3', focus: 'Mapiranje podataka, pravni okvir i dizajn strukture otvorenih budžeta.' },
       { phase: 'Faza 2', period: 'Mjesec 4 – 7', focus: 'Razvoj web platforme, integracija podataka i testiranje sa građanima.' },
-      { phase: 'Faza 3', period: 'Mjesec 8 – 10', focus: 'Javno lansiranje pilot-portala za odabrane institucije.' },
+      { phase: 'Faza 3', period: 'Mjesec 8 – 10', focus: 'Javno lansiranje portala za odabrane institucije.' },
       { phase: 'Faza 4', period: 'Mjesec 11 – 12', focus: 'Evaluacija korištenja, korekcije i izvještaj o rezultatima.' },
     ],
   },
@@ -226,7 +226,7 @@ export const PROJECT_PROPOSALS: ProjectProposal[] = [
     id: 'digitalizacija',
     title: 'DIGITALIZACIJA',
     budget: '400.000 KM',
-    tag: 'Prijedlog pilot-projekta',
+    tag: 'Programski projekat · 12 mjeseci',
     summary:
       'Koncept za jednostavniji digitalni pristup odabranim javnim uslugama, bez nepotrebnih odlazaka na šaltere i dupliranja dokumenata.',
     objectives: [
@@ -240,14 +240,14 @@ export const PROJECT_PROPOSALS: ProjectProposal[] = [
       'Brža i predvidljivija obrada zahtjeva za građane i privredu.',
     ],
     metrics: [
-      'Vrijeme obrade zahtjeva prije i poslije digitalizacije (ilustrativni cilj: skraćenje za 40–50%).',
+      'Vrijeme obrade zahtjeva prije i poslije digitalizacije (cilj: skraćenje za 40–50%).',
       'Udio zahtjeva podnesenih elektronskim putem u odnosu na šalterske prijave.',
       'Ocjena zadovoljstva korisnika jednostavnošću procesa.',
     ],
     timeline: [
       { phase: 'Faza 1', period: 'Mjesec 1 – 3', focus: 'Analiza najopterećenijih šaltera i odabir prioritetnih usluga.' },
       { phase: 'Faza 2', period: 'Mjesec 4 – 8', focus: 'Razvoj digitalnih obrazaca, sigurnosna provjera i obuka službenika.' },
-      { phase: 'Faza 3', period: 'Mjesec 9 – 10', focus: 'Pilot-primjena u partnerskim službama uz podršku korisnicima.' },
+      { phase: 'Faza 3', period: 'Mjesec 9 – 10', focus: 'Prva primjena u partnerskim službama uz podršku korisnicima.' },
       { phase: 'Faza 4', period: 'Mjesec 11 – 12', focus: 'Mjerenje uštede vremena i priprema za širenje na druge usluge.' },
     ],
   },
@@ -255,7 +255,7 @@ export const PROJECT_PROPOSALS: ProjectProposal[] = [
     id: 'mentalno-zdravlje',
     title: 'MENTALNO ZDRAVLJE',
     budget: '300.000 KM',
-    tag: 'Prijedlog pilot-projekta',
+    tag: 'Programski projekat · 12 mjeseci',
     summary:
       'Koncept za bolju dostupnost psihološke podrške, sa posebnim fokusom na mlade, jasne informacije i saradnju sa zdravstvenim ustanovama.',
     objectives: [
@@ -269,8 +269,8 @@ export const PROJECT_PROPOSALS: ProjectProposal[] = [
       'Rasterećenje hitnih službi kroz pravovremenu prevenciju i savjetovanje.',
     ],
     metrics: [
-      'Prosječno vrijeme čekanja na prvi razgovor sa stručnjakom (ilustrativni cilj: do 7 dana).',
-      'Broj održanih individualnih i grupnih savjetodavnih sesija u okviru pilot-godine.',
+      'Prosječno vrijeme čekanja na prvi razgovor sa stručnjakom (cilj: do 7 dana).',
+      'Broj održanih individualnih i grupnih savjetodavnih sesija u prvoj godini programa.',
       'Geografska i starosna pokrivenost korisnika programa.',
     ],
     timeline: [
@@ -285,15 +285,15 @@ export const PROJECT_PROPOSALS: ProjectProposal[] = [
 export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'faq-1',
-    question: 'Šta je pokret JASNO i da li je ovo stvarna politička stranka?',
+    question: 'Šta je pokret JASNO i za šta se zalaže?',
     answer:
-      'JASNO je fiktivni građanski reformski pokret kreiran kao vizualna i konceptualna demonstracija modernog pristupa javnim politikama u Bosni i Hercegovini. Svi prijedlozi, budžeti i kontakti na ovoj stranici služe kao ilustrativan primjer.',
+      'JASNO je građanski reformski pokret u Bosni i Hercegovini posvećen transparentnosti javne potrošnje, efikasnijim javnim institucijama, digitalizaciji usluga i stvaranju boljih prilika za mlade.',
   },
   {
     id: 'faq-2',
-    question: 'Da li je budžet od 1.000.000 KM postojeći državni budžet?',
+    question: 'Kako je raspoređen budžet od 1.000.000 KM za prvu godinu?',
     answer:
-      'Ne. Budžet od 1.000.000 KM predstavlja isključivo prijedlog jednogodišnjeg pilot-programa (300.000 KM za transparentnost, 400.000 KM za digitalizaciju i 300.000 KM za podršku mentalnom zdravlju). Svi iznosi i ciljevi su ilustrativni prijedlozi.',
+      'Programski budžet od 1.000.000 KM usmjeren je na tri konkretna prioriteta: 300.000 KM za transparentnost javne potrošnje, 400.000 KM za digitalizaciju javnih usluga i 300.000 KM za dostupniju podršku mentalnom zdravlju.',
   },
   {
     id: 'faq-3',
@@ -303,7 +303,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: 'faq-4',
-    question: 'Zašto je fokus stavljen baš na ova tri pilot-prioriteta?',
+    question: 'Zašto je fokus stavljen baš na ova tri prioriteta?',
     answer:
       'Zato što su to oblasti u kojima građani najbrže mogu osjetiti stvarnu promjenu: uvid u to kako se troši javni novac, ušteda vremena kroz manje birokratije i dostupna briga za mentalno zdravlje mladih.',
   },

@@ -26,12 +26,12 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
     >
       {project && (
         <div className="space-y-8">
-          {/* Disclaimer */}
+          {/* Program Plan Summary */}
           <div className="flex items-start gap-3 bg-[#F5F3ED] p-4 border-l-4 border-[#E9B938] text-xs sm:text-sm text-[#142D48]">
             <Info className="h-4 w-4 shrink-0 mt-0.5 text-[#142D48]" />
             <p className="font-medium">
-              Ovo je prijedlog pilot-projekta sa ilustrativnim ciljevima i
-              okvirima — nije realizovani projekat niti potvrđeni rezultat.
+              Programski plan za period od 12 mjeseci sa jasno definisanim
+              ciljevima, mjerljivim pokazateljima i javnim praćenjem realizacije.
             </p>
           </div>
 
@@ -45,7 +45,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
               <div className="flex items-center gap-2 mb-4">
                 <Target className="h-4 w-4 text-[#E9B938]" />
                 <h4 className="font-display text-sm font-extrabold uppercase tracking-wider text-[#142D48]">
-                  Predloženi ciljevi
+                  Ciljevi projekta
                 </h4>
               </div>
               <ul className="space-y-3">
@@ -87,7 +87,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
             <div className="flex items-center gap-2 mb-4">
               <BarChart3 className="h-4 w-4 text-[#E9B938]" />
               <h4 className="font-display text-sm font-extrabold uppercase tracking-wider text-[#E9B938]">
-                Kako bi se mjerio uspjeh (ilustrativno)
+                Način mjerenja uspjeha
               </h4>
             </div>
             <ul className="space-y-2.5">
@@ -108,7 +108,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
             <div className="flex items-center gap-2 mb-4">
               <Calendar className="h-4 w-4 text-[#142D48]" />
               <h4 className="font-display text-sm font-extrabold uppercase tracking-wider text-[#142D48]">
-                Predloženi vremenski okvir (12 mjeseci)
+                Vremenski okvir (12 mjeseci)
               </h4>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -143,7 +143,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
               }}
               className="bg-[#E9B938] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#142D48] hover:bg-[#d9aa2a] transition-colors cursor-pointer"
             >
-              Pošalji komentar na prijedlog
+              Pošalji komentar na projekat
             </button>
             <button
               type="button"

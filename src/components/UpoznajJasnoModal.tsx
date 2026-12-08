@@ -79,7 +79,7 @@ export const UpoznajJasnoModal: React.FC<UpoznajJasnoModalProps> = ({
                 02
               </p>
               <p className="font-display font-bold text-sm">
-                Pilot-projekat (1.000.000 KM)
+                Akcioni plan (1.000.000 KM)
               </p>
             </div>
             <ArrowRight className="h-4 w-4 text-[#142D48]" />

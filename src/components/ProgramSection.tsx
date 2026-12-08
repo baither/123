@@ -107,7 +107,7 @@ export const ProgramSection: React.FC<ProgramSectionProps> = ({
                             : 'border-[#142D48]/25 text-[#142D48] hover:bg-[#142D48] hover:text-[#FFFFFF]'
                         }`}
                       >
-                        <span>Pogledaj povezani pilot-prijedlog</span>
+                        <span>Pogledaj povezani projekat</span>
                         <ArrowUpRight className="h-3.5 w-3.5" />
                       </button>
                     )}

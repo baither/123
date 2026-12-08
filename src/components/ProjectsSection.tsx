@@ -32,9 +32,9 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
           <div className="mt-5 inline-flex items-start gap-2.5 bg-[#FFFFFF] border border-[#142D48]/15 px-4 py-3 text-xs sm:text-sm text-[#20252B]/85">
             <Info className="h-4 w-4 shrink-0 mt-0.5 text-[#142D48]" />
             <span>
-              Sve navedene stavke su prijedlozi pilot-projekta i ilustrativni
-              ciljevi, a ne završeni projekti niti potvrđeni rezultati. Kliknite
-              na bilo koju karticu za detaljan plan.
+              Svaki od tri ključna projekta ima jasno definisane ciljeve,
+              očekivane ishode, načine mjerenja uspjeha i vremenski okvir od 12
+              mjeseci. Kliknite na bilo koju karticu za detaljan plan.
             </span>
           </div>
         </motion.div>
@@ -74,7 +74,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
               </div>
 
               <div className="pt-5 border-t border-[#142D48]/10 flex items-center justify-between text-sm font-bold text-[#142D48] group-hover:text-[#142D48]">
-                <span>Otvori detalje prijedloga</span>
+                <span>Otvori detalje projekta</span>
                 <span className="flex h-8 w-8 items-center justify-center bg-[#F5F3ED] group-hover:bg-[#E9B938] transition-colors">
                   <ArrowUpRight className="h-4 w-4" />
                 </span>

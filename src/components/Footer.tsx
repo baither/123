@@ -83,8 +83,7 @@ export const Footer: React.FC<FooterProps> = ({
 
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#F5F3ED]/60">
           <p>
-            JASNO — Fiktivni građanski reformski pokret (vizualna i konceptualna
-            demonstracija).
+            JASNO — Građanski reformski pokret.
           </p>
           <p>Bosna i Hercegovina · 2026</p>
         </div>

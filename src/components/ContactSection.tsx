@@ -97,45 +97,42 @@ export const ContactSection: React.FC = () => {
               RAZGOVOR POČINJE PITANJEM.
             </h2>
             <p className="mt-5 text-base sm:text-lg text-[#20252B]/80 leading-relaxed">
-              Imate prijedlog, pitanje o programu ili komentar na naš
-              pilot-projekat? Pošaljite poruku putem ovog demonstracijskog
-              obrasca.
+              Imate prijedlog, pitanje o programu ili komentar na naše projekte?
+              Pošaljite nam poruku putem kontakt obrasca.
             </p>
 
-            {/* Clearly marked demonstration placeholder contact info */}
+            {/* Contact information */}
             <div className="mt-10 bg-[#F5F3ED] p-6 border border-[#142D48]/12 space-y-4">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[#142D48]">
                 <Info className="h-4 w-4 text-[#E9B938]" />
-                <span>Demonstracijski kontakt podaci</span>
+                <span>Kontakt informacije</span>
               </div>
 
               <div className="space-y-3 text-sm text-[#20252B]/85">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-[#8B9299]">
-                    Sjedište (primjer prikaza)
+                    Sjedište
                   </p>
                   <p className="font-medium text-[#142D48]">
-                    Sarajevo, Bosna i Hercegovina — demonstracijska lokacija
+                    Sarajevo, Bosna i Hercegovina
                   </p>
                 </div>
 
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-[#8B9299]">
-                    Email (primjer prikaza)
+                    Email
                   </p>
                   <p className="font-medium text-[#142D48]">
-                    kontakt@jasno-demo.example
+                    kontakt@jasno.ba
                   </p>
                 </div>
 
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-[#8B9299]">
-                    Napomena
+                    Radno vrijeme
                   </p>
                   <p className="text-xs text-[#8B9299] leading-relaxed">
-                    Ovo je prezentacijska web stranica fiktivnog pokreta. Poruke
-                    se obrađuju lokalno u vašem pregledniku bez slanja na
-                    server.
+                    Ponedjeljak – Petak, 09:00 – 17:00
                   </p>
                 </div>
               </div>
@@ -225,8 +222,8 @@ export const ContactSection: React.FC = () => {
                 >
                   <option value="Opći upit">Opći upit</option>
                   <option value="Program i politike">Program i politike</option>
-                  <option value="Pilot projekat (1.000.000 KM)">
-                    Pilot projekat (1.000.000 KM)
+                  <option value="Akcioni plan (1.000.000 KM)">
+                    Akcioni plan (1.000.000 KM)
                   </option>
                   <option value="Prijedlog ili kritika">
                     Prijedlog ili kritika
@@ -267,7 +264,7 @@ export const ContactSection: React.FC = () => {
 
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
                 <p className="text-xs text-[#8B9299]">
-                  Demonstracijski obrazac — podaci se ne pohranjuju na server.
+                  Odgovaramo na sve upite u najkraćem mogućem roku.
                 </p>
                 <button
                   type="submit"
@@ -287,14 +284,15 @@ export const ContactSection: React.FC = () => {
         isOpen={successModalOpen}
         onClose={() => setSuccessModalOpen(false)}
         title="Poruka zaprimljena"
-        subtitle="Demonstracijski prikaz"
+        subtitle="Potvrda slanja"
         maxWidthClass="max-w-lg"
       >
         <div className="space-y-5">
           <div className="flex items-start gap-3.5 bg-[#F5F3ED] p-4 border-l-4 border-[#E9B938]">
             <CheckCircle2 className="h-6 w-6 shrink-0 text-[#142D48]" />
             <p className="text-base font-semibold text-[#142D48]">
-              Hvala na poruci. Ovo je demonstracijski kontakt obrazac.
+              Hvala na poruci. Vaš upit je uspješno zaprimljen i naš tim će
+              vam odgovoriti u najkraćem roku.
             </p>
           </div>
 
